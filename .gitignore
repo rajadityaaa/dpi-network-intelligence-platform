@@ -1,0 +1,42 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+
+# PCAP files
+*.pcap
+
+# Generated CSVs
+*.csv
+flows.csv
+flows_with_anomalies.csv
+flows_cicids.csv
+
+# Large datasets
+data/
+
+# ML models
+*.pkl
+*.joblib
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+structure.txt
+dpi_engine
